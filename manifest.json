@@ -2,7 +2,7 @@
   "name": "TrenTurnos v5",
   "short_name": "TrenTurnos",
   "description": "Gestión de turnos, horas y compensaciones para tripulación de tren.",
-  "start_url": "./",
+  "start_url": ".",
   "display": "standalone",
   "background_color": "#07111F",
   "theme_color": "#07111F",
