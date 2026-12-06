@@ -1,5 +1,5 @@
 // sw.js — Service Worker de TrenTurnos v5
-// Sube este archivo a la misma carpeta de GitHub Pages donde está tu
+// Sube este archivo a la misma carpeta de GitHub Pages donde esté tu
 // HTML principal, reemplazando el que ya tenías.
 //
 // Esta versión añade el soporte para NOTIFICACIONES PUSH (avisos con
@@ -59,12 +59,12 @@ self.addEventListener('fetch', function(event){
   );
 });
 
-/* ═══════════════════════════════════════════════════════════
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    NUEVO — Confirmado por el usuario: notificaciones PUSH.
    Cuando llega un aviso (aunque la app esté cerrada), esto lo
    recibe y lo muestra como cualquier notificación normal del
    móvil.
-═══════════════════════════════════════════════════════════ */
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 self.addEventListener('push', function(event){
   var datos = {};
   try{ datos = event.data ? event.data.json() : {}; }catch(e){ datos = {}; }
